@@ -8,7 +8,7 @@
 |------|--------|-------|
 | Yve Do | [@eiwuz](https://github.com/eiwuz) | yve.do@sjsu.edu |
 | Edmond Luong | [@EdLu30](https://github.com/EdLu30) | edmond.luong@sjsu.edu |
-| Name 3 | [@username](https://github.com/username) | name@sjsu.edu |
+| Alan Hi | [@ann7vip-coder](https://github.com/ann7vip-coder) | alan.ho@sjsu.edu |
 | Name 4 | [@username](https://github.com/username) | name@sjsu.edu |
 
 **Advisor:** [Advisor Name]
