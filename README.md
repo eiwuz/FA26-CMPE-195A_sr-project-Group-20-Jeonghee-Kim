@@ -152,6 +152,8 @@ cd FA26-CMPE-195A_sr-project-Group-20-Jeonghee-Kim
 ```
 
 ### Running the PoC
+```bash
+
 1. Open MATLAB
 2. Open the True Tuner project or main MATLAB file
 3. Connect the microphone and controller hardware, if using hardware mode
@@ -163,7 +165,7 @@ cd FA26-CMPE-195A_sr-project-Group-20-Jeonghee-Kim
 If the project includes a simulation file, run it in MATLAB before connecting the physical hardware:
 % Replace main.m with the team's actual MATLAB startup file.
 run('main.m')
-
+```
 Note: this will be subject to change with future updates to GitHub files.
 
 ---
