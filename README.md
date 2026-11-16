@@ -1,6 +1,6 @@
 # Project Title
 
-> One-line description of what your project does
+> A device which will automatically tune a six-string guitar, all done within a single strum of each string.
 
 ## Team
 
@@ -11,23 +11,23 @@
 | Alan Hi | [@ann7vip-coder](https://github.com/ann7vip-coder) | alan.ho@sjsu.edu |
 | David Aguiniga | [@MrHitaDavid3](https://github.com/MrHitaDavid3) | david.aaguiniga@sjsu.edu |
 
-**Advisor:** [Advisor Name]
+**Advisor:** Jeonghee Kim
 
 ---
 
 ## Problem Statement
 
-[2-3 sentences describing the problem you're solving and why it matters]
+There are many people with disabilities which hinder their ability to pick up, learn, and even play the guitar. For instance, People with arthritis or hand dystonia may struggle to tune guitars. This causes many people to get discouraged to learn and pick up this instrument.
 
 ## Solution
 
-[2-3 sentences describing your solution approach]
+The True Tuner solves this problem: it tunes a guitar for the user. It does this with minimal hand movement, is easy on the joints, and doesn't need to be adjusted every time the user wants to retune their instrument.
 
 ### Key Features
 
-- Feature 1
-- Feature 2
-- Feature 3
+- The device will be able to filter out each string in order based on their frequency
+- Each peg will be able to be tuned without the user, since it will rely on the motor attached
+- The device will have a graphical user interface which will display the tunning of the string(s)
 
 ---
 
