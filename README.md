@@ -107,30 +107,64 @@ git clone https://github.com/SJSU-CMPE-195/FA26-CMPE-195A_sr-project-Group-20-Je
 cd FA26-CMPE-195A_sr-project-Group-20-Jeonghee-Kim
 
 # Install dependencies
-[install command]
+# This project uses MATLAB, Arduino, and/or Verilog.
+# No additional web dependencies are required.
 
 # Set up environment variables
-cp .env.example .env
-# Edit .env with your values
+# No environment variables are required.
 
 # Run database migrations (if applicable)
-[migration command]
+# No database migrations are required.
 ```
-
 ### Running Locally
 
 ```bash
-# Development mode
-[dev command]
+# Open MATLAB and open the main True Tuner MATLAB file.
+# Add the project folder to the MATLAB path.
 
-# The app will be available at http://localhost:XXXX
+# Connect the microphone and Arduino or FPGA hardware, if needed.
+
+# Select the guitar string, pluck it, and check the frequency
+# and tuning status shown by the interface.
+
+# The motor should turn the tuning peg in the correct direction.
 ```
 
 ### Running Tests
 
 ```bash
-[test command]
+# Test the system using the target guitar frequencies:
+# E2: 82.41 Hz
+# A2: 110.00 Hz
+# D3: 146.83 Hz
+# G3: 196.00 Hz
+# B3: 246.94 Hz
+# E4: 329.63 Hz
+
+# Check whether each frequency is identified as sharp,
+# flat, or in tune.
+
+# Also test the system with background noise to make
+# sure it can still detect the correct tuning direction.
+
+# The microphone, motor, and tuning-peg movement
+# will be verified through the demonstration video.
 ```
+
+### Running the PoC
+1. Open MATLAB
+2. Open the True Tuner project or main MATLAB file
+3. Connect the microphone and controller hardware, if using hardware mode
+4. Select the guitar string that will be tuned
+5. Pluck the selected string
+6. Observe the detected frequency and tuning status in the interface
+7. Verify that the motor turns the tuning peg in the correct direction
+   
+If the project includes a simulation file, run it in MATLAB before connecting the physical hardware:
+% Replace main.m with the team's actual MATLAB startup file.
+run('main.m')
+
+Note: this will be subject to change with future updates to GitHub files.
 
 ---
 
