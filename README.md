@@ -200,4 +200,16 @@ This project is licensed under the <FILL IN> License - see the [LICENSE](LICENSE
 
 ---
 
+## What's next in CMPE 195B
+During CMPE 195B, the team plans to move to fully implementing our theories and software, and start testing in full with the hardware. 
+The following is what the team plans to achieve:
+- Integrating the microphone, signal processing, controller, motor driver, and GUI into one reliable system
+- Configuring the planned stepper motors to turn the pegs without harming the instrument
+- Testing the six target frequencies with background noise
+- Improving the adjustable attachment so that it can work on every guitar and their pegs
+- Adding safety limits, an emergency stop, and conservative motor-control behavior
+- Evaluating audio or vibration feedback in order to be accessible to user who are visually impared
+- Testing the device with users who have different hand-mobility needs
+- If time permits, explore different tunings and expand onto other instruments, such as bass guitars
+
 *CMPE 195A/B - Senior Design Project | San José State University*
