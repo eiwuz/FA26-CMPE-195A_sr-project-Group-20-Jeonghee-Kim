@@ -23,6 +23,18 @@ There are many people with disabilities which hinder their ability to pick up, l
 
 The True Tuner solves this problem: it tunes a guitar for the user. It does this with minimal hand movement, is easy on the joints, and doesn't need to be adjusted every time the user wants to retune their instrument.
 
+## Proof of Concept Scope
+The Proof of Concept focuses on the riskiest part of True Tuner. Here we must demonstrate that a guitar's string frequency is able to get detected and then converted into a tuning decision that can be passed to a motor-control system.
+
+The PoC is intended to demonstrate the following end-to-end flow:
+1. A guitar string signal is captured as a test signal
+2. The captured signal is then processed to aid in estimatating its frequency
+3. The measured frequency would now get compared with the selected string's target frequency
+4. The system identifies the tunning of the string, so whether it's sharp, flat, or even within the acceptable tuning range
+5. The user interface would display the tuning result, and our motor-control logic identifies the required adjustment direction and how much torque is needed
+
+The initial PoC uses a standard six-string guitar in standard tuning. However, this is a draft of the final product. At the moment, the scope of the product limit's how much is implemented. So a final enclosure, permanent guitar installation, support for every tuning-peg design, bass-guitar support, alternate tunings, and a fully polished production interface are not going to get implemented.
+
 ### Key Features
 
 - The device will be able to filter out each string in order based on their frequency
@@ -52,10 +64,18 @@ The True Tuner solves this problem: it tunes a guitar for the user. It does this
 
 | Category | Technology |
 |----------|------------|
-| Frontend | |
-| Backend | |
-| Database | |
-| Deployment | |
+| Interface | MATLAB GUI tools as well as Python|
+| Signal processing | MATLAB |
+| Embedded control | Arduino and/or Verilog |
+| Hardware | Microphone and motors|
+| Mechanical design | Onshape and 3D printing |
+| 3D printer | Bambu P1S or equivalent |
+| Version control | Git and GitHub|
+
+## System Architecture
+The following are the main four stages of our system
+<img width="290" height="572" alt="image" src="https://github.com/user-attachments/assets/d71ff918-a365-416c-8bd7-1b1a926bc561" />
+[Explain stages here]
 
 ---
 
@@ -63,15 +83,26 @@ The True Tuner solves this problem: it tunes a guitar for the user. It does this
 
 ### Prerequisites
 
-- [Prerequisite 1] v.X.X+
-- [Prerequisite 2] v.X.X+
+#### Software
+- MATLAB with the required GUI and signal-processing suppor
+- Arduino IDE and the board support package for the selected Arduino board
+- A Verilog simulator, if running the FPGA modules or frequency simulation
+- Git
+
+#### Hardware
+- Six-string guitar
+- Microphone or other supported audio-input device
+- Microcontroller and/or FPGA board used by the project
+- Stepper motor and motor driver
+- Wiring, power supply, and an adjustable motor-to-peg attachment
+- 3D printer for the motor adapter, if the printed design is being tested
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/[org]/[repo].git
-cd [repo]
+git clone https://github.com/SJSU-CMPE-195/FA26-CMPE-195A_sr-project-Group-20-Jeonghee-Kim.git
+cd FA26-CMPE-195A_sr-project-Group-20-Jeonghee-Kim
 
 # Install dependencies
 [install command]
