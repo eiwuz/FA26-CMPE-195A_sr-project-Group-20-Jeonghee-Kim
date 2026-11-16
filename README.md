@@ -73,9 +73,11 @@ The initial PoC uses a standard six-string guitar in standard tuning. However, t
 | Version control | Git and GitHub|
 
 ## System Architecture
-The following are the main four stages of our system
+The following are the main four stages of our system:
+
 <img width="290" height="572" alt="image" src="https://github.com/user-attachments/assets/d71ff918-a365-416c-8bd7-1b1a926bc561" />
-[Explain stages here]
+
+
 
 ---
 
