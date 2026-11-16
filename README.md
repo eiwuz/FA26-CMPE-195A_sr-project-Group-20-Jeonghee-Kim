@@ -45,7 +45,7 @@ The initial PoC uses a standard six-string guitar in standard tuning. However, t
 
 ## Demo
 
-[Link to demo video or GIF]
+Demo video link: https://drive.google.com/file/d/1nV1WOJnTEm_JX6USkTODTLekR4auNFUw/view?usp=sharing
 
 **Live Demo:** [URL if deployed]
 
