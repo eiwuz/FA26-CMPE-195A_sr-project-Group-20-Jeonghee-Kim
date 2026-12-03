@@ -1,4 +1,4 @@
-# Project Title
+# The True Tuner
 
 > A device which will automatically tune a six-string guitar, all done within a single strum of each string.
 
