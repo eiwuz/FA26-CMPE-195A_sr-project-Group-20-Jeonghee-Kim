@@ -8,7 +8,7 @@
 |------|--------|-------|
 | Yve Do | [@eiwuz](https://github.com/eiwuz) | yve.do@sjsu.edu |
 | Edmond Luong | [@EdLu30](https://github.com/EdLu30) | edmond.luong@sjsu.edu |
-| Alan Hi | [@ann7vip-coder](https://github.com/ann7vip-coder) | alan.ho@sjsu.edu |
+| Alan Ho | [@ann7vip-coder](https://github.com/ann7vip-coder) | alan.ho@sjsu.edu |
 | David Aguiniga | [@MrHitaDavid3](https://github.com/MrHitaDavid3) | david.aaguiniga@sjsu.edu |
 
 **Advisor:** Jeonghee Kim
