@@ -46,6 +46,10 @@ The initial PoC uses a standard six-string guitar in standard tuning. However, t
 ## Demo
 
 Demo video link: https://drive.google.com/file/d/1nV1WOJnTEm_JX6USkTODTLekR4auNFUw/view?usp=sharing
+This is a demo for the filtering and tuning part but we have to do something to it so we can use it onto a fpga board
+
+Demo videe link: https://drive.google.com/file/d/1b_kyGDyVvAQRWmnTQMxEdxrGvac-4S5W/view?usp=sharing
+Testing the motor that is going to be tuning the guitar
 
 **Live Demo:** [URL if deployed]
 
