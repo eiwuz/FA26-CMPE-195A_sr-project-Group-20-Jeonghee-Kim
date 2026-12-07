@@ -57,9 +57,11 @@ Testing the motor that is going to be tuning the guitar
 
 ## Screenshots
 Matlab first version of what graph we should get
+
 <img width="551" height="520" alt="image" src="https://github.com/user-attachments/assets/010e8a22-18e5-49a9-b5ec-bd6cb4931a3a" />
 
 Testing the motor with a breadboard
+
 <img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/72404783-0a61-4d9f-bfa5-51113d069c18" />
 
 
