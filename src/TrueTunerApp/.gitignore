@@ -1,0 +1,120 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+.eggs/
+
+# Python testing and coverage
+.pytest_cache/
+.tox/
+.coverage
+coverage/
+htmlcov/
+coverage.xml
+nosetests.xml
+
+# Build outputs
+dist/
+build/
+out/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Go
+vendor/
+
+# Rust
+target/
+
+# Java
+*.class
+*.jar
+*.war
+.gradle/
+
+# IDE and editors
+.vscode/
+*.code-workspace
+.idea/
+*.iml
+*.iws
+*.ipr
+*.sublime-project
+*.sublime-workspace
+
+# Vim and Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# Operating system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Logs and temporary files
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+
+# Docker
+docker-data/
+.docker/
+
+# Frontend and deployment files
+*.min.js
+*.min.css
+.next/
+.nuxt/
+.output/
+.vercel/
+.netlify/
+.serverless/
+
+# TrueTuners project files
+upload/
+*.zip
+*.wav
+microphone_test*.csv
+.codex/
